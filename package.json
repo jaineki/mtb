@@ -1,0 +1,18 @@
+{
+  "name": "telegram-soundcloud-search-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Telegram group bot for searching SoundCloud and sharing track links",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "node-telegram-bot-api": "^0.66.0"
+  }
+}
